@@ -8,5 +8,5 @@ router.post('/register', registerUser);
 router.post('/login', loginUser);
 router.get('/profile', protect, getProfile);
 router.put('/profile', protect, updateUserProfile);
-
+// router.put('/profile/update', protect, updateUserProfile);
 module.exports = router;
